@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Ambientes virtuais
+.venv_ml
+.env
+.venv
+env/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados (não subir CSV, Parquet, Excel, etc.)
+data/raw/*
+data/processed/*
+data/feature_marts/*
+
+# Modelos
+models/*
+!models/README.md  # mantém apenas o readme da pasta
+
+# Saídas
+outputs/figures/*
+outputs/metrics/*
+outputs/scoring/*
+
+# VSCode
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db

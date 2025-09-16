@@ -1,0 +1,7 @@
+# inclui tudo do requirements.txt
+-r requirements.txt
+
+# ferramentas de desenvolvimento
+black>=23.0.0
+flake8>=6.0.0
+pytest>=7.0.0
