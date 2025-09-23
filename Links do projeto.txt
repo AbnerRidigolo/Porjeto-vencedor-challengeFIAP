@@ -1,0 +1,6 @@
+Link do vídeo pitch: https://youtu.be/6qUwS2xGn1k
+
+Link Dashboard: https://app.fabric.microsoft.com/view?r=eyJrIjoiZjZjN2M3MTYtYmZjMC00ZWFkLTg4ZWMtNTQ0M2FmNzg5OGRhIiwidCI6ImJjNjNjMTZjLWMyYjYtNDJhNy05NmIyLTYxZGY5NTcxNTFiYSJ9
+
+
+Link Git: https://github.com/LucasBitte/Projeto_Clickbus
